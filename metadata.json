@@ -1,0 +1,6 @@
+{
+  "name": "BIS Field Survey",
+  "description": "Offline-first Android Barangay Resident Survey application using local SQLite storage with direct MySQL sync to bis_db and household GPS capture.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
